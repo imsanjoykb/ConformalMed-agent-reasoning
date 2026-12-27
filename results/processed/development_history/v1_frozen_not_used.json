@@ -1,0 +1,45 @@
+{
+ "start_factor": 4.0,
+ "frozen_at": "2026-12-25 23:12:31",
+ "code_sha256": "a3a12491793391a8da9e4b91d5be234370d7867a8bf408ba93424a21e705a87d",
+ "rho": 0.1,
+ "score": {
+  "kind": "additive-v",
+  "lam": 0.1,
+  "beta": 0
+ },
+ "order": [
+  "llama",
+  "qwen",
+  "gemma"
+ ],
+ "kappa": 0.4,
+ "nll_tolerance": 0.005,
+ "alphas": [
+  0.2,
+  0.1,
+  0.05,
+  0.01
+ ],
+ "risk_targets": [
+  0.1,
+  0.2,
+  0.3,
+  0.4
+ ],
+ "delta": 0.1,
+ "primary": {
+  "alpha": 0.1,
+  "risk": 0.3
+ },
+ "abstain_alpha": 0.1,
+ "calibration_split": "half A certifies answers, half B calibrates sets",
+ "resplits": 200,
+ "population_draws": 2000,
+ "bootstrap": 5000,
+ "analysis_plan": [
+  "primary endpoint: average prediction-set size at alpha = 0.1 against Ensemble LAC/APS/RAPS (heterogeneous), paired bootstrap, Holm correction",
+  "secondary: accuracy (exact McNemar, Holm), certified answer rate at r = 0.3, delta = 0.1",
+  "all agents, datasets and targets are reported whatever their sign"
+ ]
+}

@@ -1,0 +1,32 @@
+start 2026-12-26 00:07:14
+00:11:42 cot medqa acc=0.48 268s
+00:14:10 cot medmcqa acc=0.55 148s
+start 2026-12-26 00:15:58
+start 2026-12-26 00:19:15
+00:21:19 cot pubmedqa acc=1.00 123s
+00:22:46 cot pubmedqa acc=0.70 87s
+00:24:37 cot pubmedqa acc=0.50 111s
+00:34:18 medagents_style medqa acc=0.43 582s
+00:42:41 medagents_style medqa acc=0.57 503s
+00:52:55 medagents_style medmcqa acc=0.52 614s
+01:00:55 medagents_style pubmedqa acc=1.00 480s
+01:07:57 medagents_style pubmedqa acc=0.65 422s
+01:15:24 medagents_style pubmedqa acc=0.40 447s
+01:21:07 mdagents_style medqa acc=0.37 343s
+01:26:17 mdagents_style medqa acc=0.37 310s
+01:28:27 mdagents_style medmcqa acc=0.50 130s
+01:34:12 mdagents_style pubmedqa acc=1.00 345s
+01:39:53 mdagents_style pubmedqa acc=0.70 342s
+01:44:24 mdagents_style pubmedqa acc=0.30 270s
+01:58:40 self_consistency medqa acc=0.40 856s
+02:13:38 self_consistency medqa acc=0.50 898s
+start 2026-12-26 02:14:24
+02:30:47 self_consistency medmcqa acc=0.58 983s
+02:42:43 self_consistency pubmedqa acc=1.00 716s
+02:52:52 self_consistency pubmedqa acc=0.75 609s
+03:03:58 self_consistency pubmedqa acc=0.50 666s
+end 2026-12-26 03:03:58
+start 2026-12-26 03:04:38
+end 2026-12-26 03:04:38
+start 2026-12-26 03:05:20
+end 2026-12-26 03:05:20

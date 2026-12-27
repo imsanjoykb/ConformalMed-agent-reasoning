@@ -1,0 +1,34 @@
+\begin{table}[!t]
+\caption{Uncertainty and Calibration}\label{tab:calibration}
+\centering\footnotesize\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{lccccc}
+\toprule
+Method & ECE & Brier & NLL & AUROC & AURC \\
+\midrule
+\multicolumn{6}{l}{\textit{MedQA}} \\
+Single, uncalibrated (llama) & 0.205 & 0.631 & 1.355 & 0.697 & \textbf{0.258} \\
+Single agent, Llama-3.2-3B & 0.132 & 0.592 & 1.143 & 0.704 & 0.265 \\
+Probability average, 4 agents & \textbf{0.119} & \textbf{0.589} & \textbf{1.137} & \textbf{0.713} & 0.269 \\
+Probability average, 12 agents & 0.132 & 0.608 & 1.139 & 0.684 & 0.291 \\
+ConformalMed & 0.139 & 0.594 & 1.151 & 0.702 & 0.265 \\
+ConformalMed (all 13 agents) & 0.155 & 0.600 & 1.160 & 0.707 & 0.267 \\
+\midrule
+\multicolumn{6}{l}{\textit{MedMCQA}} \\
+Single, uncalibrated (llama) & 0.150 & 0.593 & 1.219 & 0.726 & \textbf{0.262} \\
+Single agent, Llama-3.2-3B & 0.059 & \textbf{0.561} & 1.041 & 0.730 & \textbf{0.262} \\
+Probability average, 4 agents & 0.060 & 0.583 & 1.079 & \textbf{0.731} & 0.283 \\
+Probability average, 12 agents & 0.124 & 0.636 & 1.179 & 0.723 & 0.315 \\
+ConformalMed & 0.058 & 0.562 & 1.042 & 0.727 & 0.266 \\
+ConformalMed (all 13 agents) & \textbf{0.030} & \textbf{0.561} & \textbf{1.037} & 0.723 & 0.267 \\
+\midrule
+\multicolumn{6}{l}{\textit{PubMedQA}} \\
+Single, uncalibrated (llama) & 0.184 & 0.425 & 1.259 & 0.752 & \textbf{0.132} \\
+Single agent, Llama-3.2-3B & 0.034 & \textbf{0.377} & 0.691 & \textbf{0.755} & 0.133 \\
+Probability average, 4 agents & 0.039 & 0.389 & 0.712 & 0.733 & 0.145 \\
+Probability average, 12 agents & 0.142 & 0.447 & 0.792 & 0.696 & 0.160 \\
+ConformalMed & \textbf{0.031} & \textbf{0.377} & 0.692 & \textbf{0.755} & 0.133 \\
+ConformalMed (all 13 agents) & 0.038 & 0.378 & \textbf{0.690} & 0.754 & 0.134 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{0.98\linewidth}\scriptsize AUROC: detection of wrong answers by low confidence. AURC: area under the risk--coverage curve. Lower is better except for AUROC.\end{minipage}
+\end{table}

@@ -1,0 +1,19 @@
+\begin{table}[!t]
+\caption{Computational Efficiency (Mean of the Three Datasets)}\label{tab:efficiency}
+\centering\footnotesize\setlength{\tabcolsep}{2.7pt}
+\begin{tabular}{lcccccccc}
+\toprule
+& & & & & & \multicolumn{3}{c}{Latency (s)} \\ \cmidrule(lr){7-9} Configuration & Calls & Tokens & Comp. & Acc. & Size & Mean & Med. & P95 \\
+\midrule
+1 agent & 1.0 & 252 & 806 & 62.0 & 2.25 & 1.19 & 1.16 & 1.96 \\
+2 agents & 2.0 & 287 & 918 & 62.0 & 2.25 & -- & -- & -- \\
+3 agents & 3.0 & 327 & 1046 & 61.9 & 2.27 & -- & -- & -- \\
+4 agents & 4.0 & 364 & 1165 & 61.9 & 2.27 & 1.66 & 1.63 & 2.41 \\
+8 agents & 8.0 & 725 & 1778 & 61.7 & 2.26 & 2.57 & 2.61 & 3.74 \\
+12 agents & 12.0 & 1067 & 2120 & 61.7 & 2.26 & 3.14 & 3.14 & 4.62 \\
+12 agents + critic & 13.0 & 1139 & 2351 & 61.7 & 2.26 & 3.79 & 3.78 & 5.31 \\
+Adaptive & 2.5 & 330 & 961 & 61.9 & 2.25 & 1.80 & 1.51 & 3.65 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{0.98\linewidth}\scriptsize Tokens: prompt tokens per question; scoring generates none. Comp.: tokens times parameters (billions). Latency: batch size one, 60 questions, two CPU cores. The adaptive row pays each reached stage separately, without prefix reuse between the first two stages.\end{minipage}
+\end{table}

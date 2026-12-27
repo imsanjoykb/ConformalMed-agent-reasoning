@@ -1,0 +1,20 @@
+{"event": "start", "time": "2026-12-25 23:12:51", "model": "gemma", "sha256": "8270790f3ab69fdfe860b7b64008d9a19986d8df7e407bb018184caa08798ebd", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 596, "batches": 63, "suffix_tokens": 129}
+23:12:56 batch 1/63 q=11 tok/s=750 elapsed=0.1m eta=5.1m
+23:14:02 batch 11/63 q=104 tok/s=587 elapsed=1.2m eta=5.6m
+23:15:53 batch 21/63 q=204 tok/s=434 elapsed=3.0m eta=6.1m
+23:17:12 batch 31/63 q=314 tok/s=448 elapsed=4.3m eta=4.5m
+23:18:14 batch 41/63 q=401 tok/s=474 elapsed=5.4m eta=2.9m
+23:19:13 batch 51/63 q=497 tok/s=500 elapsed=6.4m eta=1.5m
+23:19:58 batch 61/63 q=575 tok/s=527 elapsed=7.1m eta=0.2m
+23:20:09 batch 63/63 q=596 tok/s=532 elapsed=7.3m eta=0.0m
+{"event": "end", "time": "2026-12-25 23:20:09", "questions": 596, "tokens": 232978, "seconds": 437.7, "peak_rss_gb": 5.44}
+{"event": "start", "time": "2026-12-25 23:20:45", "model": "gemma", "sha256": "8270790f3ab69fdfe860b7b64008d9a19986d8df7e407bb018184caa08798ebd", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 0, "batches": 0, "suffix_tokens": 129}
+{"event": "end", "time": "2026-12-25 23:20:45", "questions": 0, "tokens": 0, "seconds": 0.0, "peak_rss_gb": 5.43}
+{"event": "start", "time": "2026-12-26 03:05:58", "model": "gemma", "sha256": "8270790f3ab69fdfe860b7b64008d9a19986d8df7e407bb018184caa08798ebd", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 200, "batches": 27, "suffix_tokens": 129}
+03:06:03 batch 1/27 q=6 tok/s=677 elapsed=0.1m eta=2.2m
+03:06:53 batch 11/27 q=78 tok/s=684 elapsed=0.9m eta=1.3m
+03:07:50 batch 21/27 q=157 tok/s=666 elapsed=1.9m eta=0.5m
+03:08:26 batch 27/27 q=200 tok/s=649 elapsed=2.5m eta=0.0m
+{"event": "end", "time": "2026-12-26 03:08:26", "questions": 200, "tokens": 96189, "seconds": 148.2, "peak_rss_gb": 5.44}
+{"event": "start", "time": "2026-12-26 03:09:04", "model": "gemma", "sha256": "8270790f3ab69fdfe860b7b64008d9a19986d8df7e407bb018184caa08798ebd", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 0, "batches": 0, "suffix_tokens": 129}
+{"event": "end", "time": "2026-12-26 03:09:04", "questions": 0, "tokens": 0, "seconds": 0.0, "peak_rss_gb": 5.44}

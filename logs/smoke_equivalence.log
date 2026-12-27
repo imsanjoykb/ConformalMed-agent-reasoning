@@ -1,0 +1,17 @@
+gemma '<bos><start_of_turn>user\n' '<end_of_turn>\n<start_of_turn>model\n' {'A': [562, 236776], 'B': [603, 236799], 'C': [565, 236780], 'D': [622, 236796], 'E': [645, 236788]} 512
+277 max|dlogp| block vs separate 0.803 cached None mass [1.0, 1.0, 1.0, 1.0] pred AAAA AAAA B
+209 max|dlogp| block vs separate 0.167 cached None mass [1.0, 1.0, 1.0, 1.0] pred AAAA AAAA B
+206 max|dlogp| block vs separate 0.71 cached None mass [1.0, 1.0, 1.0, 1.0] pred AAAA AAAA C
+129 max|dlogp| block vs separate 1.01 cached None mass [1.0, 1.0, 1.0, 1.0] pred AADD AADD B
+619 max|dlogp| block vs separate 0.536 cached None mass [1.0, 1.0, 1.0, 1.0] pred AAAA AAAA A
+qwen '<|im_start|>user\n' '<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n' {'A': [32, 362], 'B': [33, 425], 'C': [34, 356], 'D': [35, 422], 'E': [36, 468]} None
+281 max|dlogp| block vs separate 0.784 cached 0.302 mass [1.0, 1.0, 1.0, 1.0] pred AAAA AAAA B
+223 max|dlogp| block vs separate 0.845 cached 0.184 mass [1.0, 1.0, 1.0, 1.0] pred AAAA AAAA B
+200 max|dlogp| block vs separate 0.701 cached 0.701 mass [0.001, 0.844, 0.873, 0.245] pred DCDC DCDB C
+130 max|dlogp| block vs separate 1.788 cached 1.717 mass [0.0, 0.999, 0.999, 0.152] pred CDDD CDDD B
+653 max|dlogp| block vs separate 1.028 cached 0.329 mass [1.0, 1.0, 1.0, 1.0] pred AAAA AAAA A
+gemma len 129 FLOAT32 block-vs-separate max|dlogp| 0.0002951622009277344 | bf16-vs-float32 max|dprob| 0.0047
+gemma len 277 FLOAT32 block-vs-separate max|dlogp| 1.71661376953125e-05 | bf16-vs-float32 max|dprob| 0.0
+gemma len 619 FLOAT32 block-vs-separate max|dlogp| 2.09808349609375e-05 | bf16-vs-float32 max|dprob| 0.0
+qwen len 130 FLOAT32 block-vs-separate max|dlogp| 0.00015926361083984375 | bf16-vs-float32 max|dprob| 0.1138
+qwen len 281 FLOAT32 block-vs-separate max|dlogp| 0.00052642822265625 | bf16-vs-float32 max|dprob| 0.0205

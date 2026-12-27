@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.aux
+*.blg
+*.fls
+*.fdb_latexmk
+*.out
+data/raw/
+checkpoints/*.gguf
+manuscript/*.log
+
+
+manuscipt/
+proofs/
+literature/

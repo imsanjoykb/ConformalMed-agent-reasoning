@@ -1,0 +1,25 @@
+\begin{table}[!t]
+\caption{Generalization Across Model Families}\label{tab:cross_model}
+\centering\footnotesize\setlength{\tabcolsep}{2.7pt}
+\begin{tabular}{llccccccc}
+\toprule
+& & \multicolumn{3}{c}{Accuracy (\%)} & \multicolumn{3}{c}{Set size at 90\%} & \\ \cmidrule(lr){3-5}\cmidrule(lr){6-8} Dataset & Panel & Single & Avg. & Ours & Single & Avg. & Ours & $\bar\phi$ \\
+\midrule
+MedQA & Gemma-3-1B & 29.6 & 29.8 & \textbf{30.5} & \textbf{3.55} & 3.59 & \textbf{3.55} & 0.75 \\
+ & Qwen3-1.7B & 41.2 & 40.9 & \textbf{41.3} & \textbf{3.25} & 3.27 & 3.28 & 0.78 \\
+ & Llama-3.2-3B & \textbf{56.2} & 55.5 & 55.9 & \textbf{2.49} & 2.55 & 2.54 & 0.84 \\
+ & All three & -- & \textbf{56.0} & \textbf{56.0} & -- & 2.63 & \textbf{2.53} & 0.35 \\
+\midrule
+MedMCQA & Gemma-3-1B & 34.0 & \textbf{34.4} & 33.2 & \textbf{3.41} & \textbf{3.41} & 3.42 & 0.85 \\
+ & Qwen3-1.7B & 41.0 & \textbf{42.0} & 40.2 & \textbf{3.14} & 3.16 & 3.17 & 0.81 \\
+ & Llama-3.2-3B & \textbf{56.3} & 53.3 & \textbf{56.3} & \textbf{2.52} & 2.63 & \textbf{2.52} & 0.79 \\
+ & All three & -- & 49.8 & \textbf{55.5} & -- & 2.72 & \textbf{2.51} & 0.37 \\
+\midrule
+PubMedQA & Gemma-3-1B & \textbf{57.4} & 56.8 & 57.0 & 2.12 & \textbf{2.11} & \textbf{2.11} & 0.97 \\
+ & Qwen3-1.7B & 66.0 & 66.2 & \textbf{66.4} & 2.10 & \textbf{2.09} & 2.10 & 0.92 \\
+ & Llama-3.2-3B & \textbf{73.6} & 73.4 & \textbf{73.6} & \textbf{1.73} & 1.76 & \textbf{1.73} & 0.92 \\
+ & All three & -- & 72.8 & \textbf{73.6} & -- & 2.03 & \textbf{1.73} & 0.63 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{0.98\linewidth}\scriptsize Single: neutral prompt. Avg.: probability average of the panel. Ours: proposed aggregation and score on the same panel, without critic and cascade. $\bar\phi$: mean pairwise correlation of agent errors.\end{minipage}
+\end{table}

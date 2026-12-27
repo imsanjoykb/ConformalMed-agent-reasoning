@@ -1,0 +1,68 @@
+{"event": "start", "time": "2026-12-25 16:38:19", "model": "gemma", "sha256": "8270790f3ab69fdfe860b7b64008d9a19986d8df7e407bb018184caa08798ebd", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 5373, "batches": 587, "suffix_tokens": 129}
+16:38:24 batch 1/14 q=16 tok/s=571 elapsed=0.1m eta=1.1m
+16:39:08 batch 11/14 q=113 tok/s=634 elapsed=0.8m eta=0.2m
+16:39:24 batch 14/14 q=139 tok/s=607 elapsed=1.1m eta=0.0m
+{"event": "end", "time": "2026-12-25 16:39:24", "questions": 139, "tokens": 39201, "seconds": 64.6, "peak_rss_gb": 5.45}
+{"event": "start", "time": "2026-12-25 16:44:05", "model": "gemma", "sha256": "8270790f3ab69fdfe860b7b64008d9a19986d8df7e407bb018184caa08798ebd", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 5234, "batches": 573, "suffix_tokens": 129}
+16:44:08 batch 1/573 q=7 tok/s=715 elapsed=0.1m eta=37.3m
+16:44:50 batch 11/573 q=108 tok/s=656 elapsed=0.8m eta=38.4m
+16:45:32 batch 21/573 q=176 tok/s=658 elapsed=1.5m eta=38.4m
+16:46:19 batch 31/573 q=283 tok/s=637 elapsed=2.2m eta=39.1m
+16:47:04 batch 41/573 q=374 tok/s=631 elapsed=3.0m eta=38.9m
+16:47:50 batch 51/573 q=477 tok/s=629 elapsed=3.8m eta=38.4m
+16:48:41 batch 61/573 q=565 tok/s=616 elapsed=4.6m eta=38.6m
+16:49:36 batch 71/573 q=659 tok/s=596 elapsed=5.5m eta=39.0m
+16:51:16 batch 81/573 q=760 tok/s=524 elapsed=7.2m eta=43.7m
+16:53:02 batch 91/573 q=856 tok/s=473 elapsed=8.9m eta=47.4m
+16:53:59 batch 101/573 q=941 tok/s=475 elapsed=9.9m eta=46.3m
+16:55:03 batch 111/573 q=1038 tok/s=472 elapsed=11.0m eta=45.7m
+16:55:54 batch 121/573 q=1125 tok/s=477 elapsed=11.8m eta=44.2m
+16:56:46 batch 131/573 q=1221 tok/s=481 elapsed=12.7m eta=42.8m
+16:58:07 batch 141/573 q=1320 tok/s=468 elapsed=14.0m eta=43.0m
+16:59:00 batch 151/573 q=1431 tok/s=472 elapsed=14.9m eta=41.7m
+16:59:44 batch 161/573 q=1513 tok/s=479 elapsed=15.7m eta=40.1m
+17:00:28 batch 171/573 q=1615 tok/s=487 elapsed=16.4m eta=38.5m
+17:01:11 batch 181/573 q=1697 tok/s=493 elapsed=17.1m eta=37.1m
+17:02:08 batch 191/573 q=1801 tok/s=494 elapsed=18.1m eta=36.1m
+17:03:02 batch 201/573 q=1905 tok/s=495 elapsed=19.0m eta=35.1m
+17:03:58 batch 211/573 q=2003 tok/s=496 elapsed=19.9m eta=34.1m
+17:04:50 batch 221/573 q=2094 tok/s=498 elapsed=20.8m eta=33.1m
+17:05:32 batch 231/573 q=2172 tok/s=502 elapsed=21.5m eta=31.8m
+17:06:16 batch 241/573 q=2261 tok/s=507 elapsed=22.2m eta=30.6m
+17:07:06 batch 251/573 q=2345 tok/s=509 elapsed=23.0m eta=29.5m
+17:07:48 batch 261/573 q=2407 tok/s=513 elapsed=23.7m eta=28.4m
+17:08:28 batch 271/573 q=2477 tok/s=518 elapsed=24.4m eta=27.2m
+17:09:09 batch 281/573 q=2574 tok/s=522 elapsed=25.1m eta=26.1m
+17:09:50 batch 291/573 q=2647 tok/s=526 elapsed=25.8m eta=25.0m
+17:10:32 batch 301/573 q=2717 tok/s=530 elapsed=26.5m eta=23.9m
+17:11:15 batch 311/573 q=2808 tok/s=534 elapsed=27.2m eta=22.9m
+17:11:54 batch 321/573 q=2886 tok/s=538 elapsed=27.8m eta=21.8m
+17:12:40 batch 331/573 q=2982 tok/s=540 elapsed=28.6m eta=20.9m
+17:13:21 batch 341/573 q=3064 tok/s=543 elapsed=29.3m eta=19.9m
+17:14:03 batch 351/573 q=3154 tok/s=546 elapsed=30.0m eta=19.0m
+17:14:44 batch 361/573 q=3228 tok/s=549 elapsed=30.7m eta=18.0m
+17:15:28 batch 371/573 q=3335 tok/s=551 elapsed=31.4m eta=17.1m
+17:16:06 batch 381/573 q=3412 tok/s=555 elapsed=32.0m eta=16.1m
+17:16:49 batch 391/573 q=3520 tok/s=557 elapsed=32.7m eta=15.2m
+17:17:30 batch 401/573 q=3611 tok/s=560 elapsed=33.4m eta=14.3m
+17:18:15 batch 411/573 q=3728 tok/s=562 elapsed=34.2m eta=13.5m
+17:18:58 batch 421/573 q=3829 tok/s=564 elapsed=34.9m eta=12.6m
+17:19:43 batch 431/573 q=3933 tok/s=566 elapsed=35.6m eta=11.7m
+17:20:23 batch 441/573 q=4016 tok/s=568 elapsed=36.3m eta=10.9m
+17:21:07 batch 451/573 q=4116 tok/s=570 elapsed=37.0m eta=10.0m
+17:21:48 batch 461/573 q=4208 tok/s=572 elapsed=37.7m eta=9.2m
+17:22:30 batch 471/573 q=4296 tok/s=574 elapsed=38.4m eta=8.3m
+17:23:09 batch 481/573 q=4384 tok/s=576 elapsed=39.1m eta=7.5m
+17:23:55 batch 491/573 q=4490 tok/s=577 elapsed=39.8m eta=6.7m
+17:24:37 batch 501/573 q=4594 tok/s=578 elapsed=40.5m eta=5.8m
+17:25:24 batch 511/573 q=4676 tok/s=579 elapsed=41.3m eta=5.0m
+17:26:06 batch 521/573 q=4758 tok/s=580 elapsed=42.0m eta=4.2m
+17:26:57 batch 531/573 q=4860 tok/s=579 elapsed=42.9m eta=3.4m
+17:27:38 batch 541/573 q=4945 tok/s=580 elapsed=43.6m eta=2.6m
+17:28:21 batch 551/573 q=5022 tok/s=582 elapsed=44.3m eta=1.8m
+17:29:06 batch 561/573 q=5114 tok/s=583 elapsed=45.0m eta=1.0m
+17:29:51 batch 571/573 q=5219 tok/s=583 elapsed=45.8m eta=0.2m
+17:29:59 batch 573/573 q=5234 tok/s=584 elapsed=45.9m eta=0.0m
+{"event": "end", "time": "2026-12-25 17:29:59", "questions": 5234, "tokens": 1607377, "seconds": 2754.2, "peak_rss_gb": 6.2}
+{"event": "start", "time": "2026-12-25 17:30:36", "model": "gemma", "sha256": "8270790f3ab69fdfe860b7b64008d9a19986d8df7e407bb018184caa08798ebd", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 0, "batches": 0, "suffix_tokens": 129}
+{"event": "end", "time": "2026-12-25 17:30:36", "questions": 0, "tokens": 0, "seconds": 0.0, "peak_rss_gb": 5.44}

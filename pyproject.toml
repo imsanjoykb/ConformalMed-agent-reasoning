@@ -1,0 +1,8 @@
+[project]
+name = "conformalmed"
+version = "1.0.0"
+description = "Certified answers and prediction sets from adaptive multi-agent medical language models"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+[tool.pytest.ini_options]
+testpaths = ["tests"]

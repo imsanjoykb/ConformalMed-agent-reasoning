@@ -1,0 +1,4 @@
+dataset,options,dev,calibration,test,dev_cal_source,test_source,mean_words_test,majority_class
+MedQA,4,300,500,1273,official train,official test,134,0.27729772191673213
+MedMCQA,4,300,1000,1000,labeled validation,labeled validation,26,0.329
+PubMedQA,3,200,300,500,500 non-test PMIDs,official test,218,0.552

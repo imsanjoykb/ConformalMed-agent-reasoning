@@ -1,0 +1,102 @@
+{
+ "start_factor": 4.0,
+ "frozen_at": "2026-12-25 23:15:53",
+ "code_sha256": "280fa53990f27844a0d067d218800ab786c180593dc18e678542aa335767e286",
+ "rho": 3.0,
+ "eta": 0.01,
+ "score": {
+  "kind": "additive",
+  "lam": 0.5,
+  "beta": 0
+ },
+ "order": [
+  "llama",
+  "qwen",
+  "gemma"
+ ],
+ "kappa": 0.4,
+ "nll_tolerance": 0.005,
+ "alphas": [
+  0.2,
+  0.1,
+  0.05,
+  0.01
+ ],
+ "risk_targets": [
+  0.1,
+  0.2,
+  0.3,
+  0.4
+ ],
+ "delta": 0.1,
+ "primary": {
+  "alpha": 0.1,
+  "risk": 0.3
+ },
+ "abstain_alpha": 0.1,
+ "calibration_split": "half A certifies answers, half B calibrates sets",
+ "resplits": 200,
+ "population_draws": 2000,
+ "bootstrap": 5000,
+ "analysis_plan": [
+  "primary endpoint: average prediction-set size at alpha = 0.1 against Ensemble LAC/APS/RAPS (heterogeneous), paired bootstrap, Holm correction",
+  "secondary: accuracy (exact McNemar, Holm), certified answer rate at r = 0.3, delta = 0.1",
+  "MedQA: development accuracy on the official training split is unusually high for a 3B model, which suggests memorised training questions; calibration from that split may not be exchangeable with the official test set, so a within-test calibration (500 of the 1,273 test questions, 200 random splits) is planned before any test label is evaluated",
+  "all agents, datasets and targets are reported whatever their sign"
+ ]
+}
+medqa {'single:gemma': (0.277, 0.263, 1.395), 'diagnostic:gemma': (0.28, 0.24, 1.398), 'evidence:gemma': (0.263, 0.25, 1.398), 'reasoning:gemma': (0.273, 0.23, 1.398), 'single:qwen': (0.403, 0.437, 1.258), 'diagnostic:qwen': (0.373, 0.443, 1.282), 'evidence:qwen': (0.437, 0.453, 1.257), 'reasoning:qwen': (0.407, 0.423, 1.269), 'single:llama': (0.703, 0.737, 0.753), 'diagnostic:llama': (0.677, 0.69, 0.815), 'evidence:llama': (0.693, 0.713, 0.762), 'reasoning:llama': (0.693, 0.697, 0.783), 'critic:llama': (0.593, 0.6, 0.965)}
+medmcqa {'single:gemma': (0.33, 0.32, 1.37), 'diagnostic:gemma': (0.307, 0.32, 1.375), 'evidence:gemma': (0.337, 0.3, 1.37), 'reasoning:gemma': (0.34, 0.323, 1.371), 'single:qwen': (0.373, 0.363, 1.285), 'diagnostic:qwen': (0.373, 0.38, 1.278), 'evidence:qwen': (0.37, 0.37, 1.283), 'reasoning:qwen': (0.38, 0.387, 1.284), 'single:llama': (0.54, 0.51, 1.107), 'diagnostic:llama': (0.497, 0.463, 1.157), 'evidence:llama': (0.507, 0.5, 1.147), 'reasoning:llama': (0.477, 0.503, 1.149), 'critic:llama': (0.447, 0.443, 1.231)}
+pubmedqa {'single:gemma': (0.515, 0.525, 0.969), 'diagnostic:gemma': (0.515, 0.505, 0.97), 'evidence:gemma': (0.505, 0.51, 0.971), 'reasoning:gemma': (0.51, 0.51, 0.969), 'single:qwen': (0.585, 0.62, 0.894), 'diagnostic:qwen': (0.61, 0.62, 0.874), 'evidence:qwen': (0.615, 0.615, 0.888), 'reasoning:qwen': (0.63, 0.625, 0.883), 'single:llama': (0.74, 0.74, 0.713), 'diagnostic:llama': (0.74, 0.735, 0.745), 'evidence:llama': (0.71, 0.71, 0.772), 'reasoning:llama': (0.71, 0.72, 0.763), 'critic:llama': (0.69, 0.675, 0.803)}
+{'start_factor': 1.5, 'answer_rate': 0.4478}
+{'start_factor': 2.0, 'answer_rate': 0.4834}
+{'start_factor': 3.0, 'answer_rate': 0.4839}
+{'start_factor': 4.0, 'answer_rate': 0.4886}
+{'start_factor': 6.0, 'answer_rate': 0.4709}
+{'start_factor': 8.0, 'answer_rate': 0.4649}
+{'rho': 0.1, 'eta': None, 'nll_pool': np.float64(0.873), 'nll_dap': np.float64(0.8718)}
+{'rho': 0.1, 'eta': 0.3, 'nll_pool': np.float64(0.8708), 'nll_dap': np.float64(0.8688)}
+{'rho': 0.1, 'eta': 0.1, 'nll_pool': np.float64(0.8683), 'nll_dap': np.float64(0.8664)}
+{'rho': 0.1, 'eta': 0.03, 'nll_pool': np.float64(0.8646), 'nll_dap': np.float64(0.8631)}
+{'rho': 0.1, 'eta': 0.01, 'nll_pool': np.float64(0.862), 'nll_dap': np.float64(0.8606)}
+{'rho': 0.3, 'eta': None, 'nll_pool': np.float64(0.8759), 'nll_dap': np.float64(0.8756)}
+{'rho': 0.3, 'eta': 0.3, 'nll_pool': np.float64(0.8732), 'nll_dap': np.float64(0.8717)}
+{'rho': 0.3, 'eta': 0.1, 'nll_pool': np.float64(0.87), 'nll_dap': np.float64(0.8683)}
+{'rho': 0.3, 'eta': 0.03, 'nll_pool': np.float64(0.8651), 'nll_dap': np.float64(0.8629)}
+{'rho': 0.3, 'eta': 0.01, 'nll_pool': np.float64(0.862), 'nll_dap': np.float64(0.8606)}
+{'rho': 1.0, 'eta': None, 'nll_pool': np.float64(0.8797), 'nll_dap': np.float64(0.88)}
+{'rho': 1.0, 'eta': 0.3, 'nll_pool': np.float64(0.8761), 'nll_dap': np.float64(0.8761)}
+{'rho': 1.0, 'eta': 0.1, 'nll_pool': np.float64(0.872), 'nll_dap': np.float64(0.8707)}
+{'rho': 1.0, 'eta': 0.03, 'nll_pool': np.float64(0.8658), 'nll_dap': np.float64(0.8637)}
+{'rho': 1.0, 'eta': 0.01, 'nll_pool': np.float64(0.8621), 'nll_dap': np.float64(0.8604)}
+{'rho': 3.0, 'eta': None, 'nll_pool': np.float64(0.8824), 'nll_dap': np.float64(0.8829)}
+{'rho': 3.0, 'eta': 0.3, 'nll_pool': np.float64(0.8779), 'nll_dap': np.float64(0.8785)}
+{'rho': 3.0, 'eta': 0.1, 'nll_pool': np.float64(0.8732), 'nll_dap': np.float64(0.8726)}
+{'rho': 3.0, 'eta': 0.03, 'nll_pool': np.float64(0.8662), 'nll_dap': np.float64(0.8647)}
+{'rho': 3.0, 'eta': 0.01, 'nll_pool': np.float64(0.862), 'nll_dap': np.float64(0.8604)}
+{'kind': 'additive', 'lam': 0.5, 'beta': 0, 'rel_size': 0.5627, 'medqa': 0.4472, 'medmcqa': 0.6486, 'pubmedqa': 0.5922}
+{'kind': 'additive', 'lam': 0.25, 'beta': 0, 'rel_size': 0.5629, 'medqa': 0.4514, 'medmcqa': 0.6467, 'pubmedqa': 0.5906}
+{'kind': 'additive', 'lam': 1.0, 'beta': 0, 'rel_size': 0.5651, 'medqa': 0.4492, 'medmcqa': 0.6567, 'pubmedqa': 0.5894}
+{'kind': 'additive', 'lam': 0.1, 'beta': 0, 'rel_size': 0.566, 'medqa': 0.4553, 'medmcqa': 0.6511, 'pubmedqa': 0.5917}
+{'kind': 'pool-lac', 'rel_size': 0.5675, 'medqa': 0.4561, 'medmcqa': 0.6547, 'pubmedqa': 0.5917}
+{'kind': 'additive-v', 'lam': 0.1, 'beta': 0, 'rel_size': 0.5688, 'medqa': 0.4558, 'medmcqa': 0.6578, 'pubmedqa': 0.5928}
+{'kind': 'dap-lac', 'rel_size': 0.5689, 'medqa': 0.455, 'medmcqa': 0.6528, 'pubmedqa': 0.5989}
+{'kind': 'additive-v', 'lam': 0.25, 'beta': 0, 'rel_size': 0.5709, 'medqa': 0.4581, 'medmcqa': 0.6608, 'pubmedqa': 0.5939}
+{'kind': 'additive-v', 'lam': 0.5, 'beta': 0, 'rel_size': 0.5727, 'medqa': 0.4581, 'medmcqa': 0.6639, 'pubmedqa': 0.5961}
+{'kind': 'additive', 'lam': 1.0, 'beta': 0.1, 'rel_size': 0.5762, 'medqa': 0.4497, 'medmcqa': 0.6711, 'pubmedqa': 0.6078}
+{'kind': 'additive', 'lam': 0.1, 'beta': 0.1, 'rel_size': 0.5778, 'medqa': 0.4586, 'medmcqa': 0.6608, 'pubmedqa': 0.6139}
+{'kind': 'additive', 'lam': 0.25, 'beta': 0.1, 'rel_size': 0.5782, 'medqa': 0.4589, 'medmcqa': 0.6608, 'pubmedqa': 0.615}
+{'kind': 'additive', 'lam': 0.5, 'beta': 0.1, 'rel_size': 0.5782, 'medqa': 0.4558, 'medmcqa': 0.6633, 'pubmedqa': 0.6156}
+{'kind': 'additive-v', 'lam': 1.0, 'beta': 0, 'rel_size': 0.5792, 'medqa': 0.4708, 'medmcqa': 0.6644, 'pubmedqa': 0.6022}
+{'order': ['gemma', 'llama', 'qwen'], 'kappa': 0.6, 'nll': 0.8558, 'rel_compute': 0.792, 'calls': 10.1172}
+{'order': ['llama', 'gemma', 'qwen'], 'kappa': 0.6, 'nll': 0.8561, 'rel_compute': 0.6264, 'calls': 6.2089}
+{'order': ['llama', 'qwen', 'gemma'], 'kappa': 0.6, 'nll': 0.8562, 'rel_compute': 0.626, 'calls': 6.18}
+{'order': ['llama', 'qwen', 'gemma'], 'kappa': 0.55, 'nll': 0.8563, 'rel_compute': 0.5871, 'calls': 5.49}
+{'order': ['llama', 'gemma', 'qwen'], 'kappa': 0.55, 'nll': 0.8563, 'rel_compute': 0.5888, 'calls': 5.5661}
+{'order': ['gemma', 'llama', 'qwen'], 'kappa': 0.65, 'nll': 0.8564, 'rel_compute': 0.8114, 'calls': 10.3867}
+{'order': ['llama', 'gemma', 'qwen'], 'kappa': 0.65, 'nll': 0.857, 'rel_compute': 0.6595, 'calls': 6.8139}
+{'order': ['llama', 'qwen', 'gemma'], 'kappa': 0.65, 'nll': 0.857, 'rel_compute': 0.6576, 'calls': 6.7628}
+{'order': ['gemma', 'llama', 'qwen'], 'kappa': 0.7, 'nll': 0.8571, 'rel_compute': 0.8366, 'calls': 10.7367}
+{'order': ['llama', 'qwen', 'gemma'], 'kappa': 0.45, 'nll': 0.8571, 'rel_compute': 0.4775, 'calls': 3.5583}
+{'order': ['llama', 'gemma', 'qwen'], 'kappa': 0.45, 'nll': 0.8571, 'rel_compute': 0.4785, 'calls': 3.6117}
+{'order': ['llama', 'qwen', 'gemma'], 'kappa': 0.5, 'nll': 0.8575, 'rel_compute': 0.5365, 'calls': 4.5733}

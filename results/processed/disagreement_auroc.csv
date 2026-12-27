@@ -1,0 +1,19 @@
+dataset,signal,auroc
+medqa,"Weighted JSD, all agents",0.3548887998397115
+medqa,"Unweighted JSD, 12 agents",0.3122770987778
+medqa,"Vote disagreement, 12 agents",0.5450485874574234
+medqa,"JSD, 4 Llama roles",0.5866484672410338
+medqa,"Vote disagreement, 4 Llama roles",0.5732080244439992
+medqa,One minus top posterior,0.7065117210979763
+medmcqa,"Weighted JSD, all agents",0.3551533556027938
+medmcqa,"Unweighted JSD, 12 agents",0.3159591051725883
+medmcqa,"Vote disagreement, 12 agents",0.544279785403381
+medmcqa,"JSD, 4 Llama roles",0.4002591355400344
+medmcqa,"Vote disagreement, 4 Llama roles",0.5613199716570503
+medmcqa,One minus top posterior,0.7233080271282518
+pubmedqa,"Weighted JSD, all agents",0.4031414690382082
+pubmedqa,"Unweighted JSD, 12 agents",0.3655920619235837
+pubmedqa,"Vote disagreement, 12 agents",0.5863389328063241
+pubmedqa,"JSD, 4 Llama roles",0.46570322793148883
+pubmedqa,"Vote disagreement, 4 Llama roles",0.5584136198945981
+pubmedqa,One minus top posterior,0.7539937417654808

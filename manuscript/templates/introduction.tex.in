@@ -1,0 +1,22 @@
+\section{Introduction}
+\IEEEPARstart{L}{arge} language models (LLMs) answer medical examination questions well enough to be considered for decision support, but a fluent wrong answer gives the clinician no warning. A popular remedy is to ask several models. Systems such as MedAgents~\cite{tang2024medagents} and MDAgents~\cite{kim2024mdagents} let role-prompted agents discuss a case, and their consensus is often read as a sign of reliability.
+
+There are reasons for doubt. Debate can drive agents to near-complete consensus whether or not they are right~\cite{dai2026}. Language models make correlated errors, especially when they share a provider or architecture~\cite{kim2025correlated}, and a panel of nine judges can carry the information of about two independent votes~\cite{kohli2026judges}. On MedQA, 13.4\% of the unanimous votes of one published medical agent system were wrong~\cite{wang2026probeguard}. Multi-agent debate does not reliably beat simple single-model baselines~\cite{smit2023mad,zhang2025mad}, and the same holds for medical question answering~\cite{zhu2025board}. Other studies do find gains when the agents come from different vendors~\cite{yuan2026mixed}. Whether consensus and collaboration deserve trust is therefore an empirical question.
+
+A decision support system needs more than accuracy. It must say how far each output can be trusted. Conformal prediction turns model scores into label sets that contain the truth with a chosen probability, without assumptions on the model~\cite{vovk2022,angelopoulos2023gentle}. It has been applied to single LLMs on medical questions~\cite{kumar2023mcqa,ke2025coverage,yang2025blackbox,machcha2026abstain} and to pooled agent opinions~\cite{wang2026csc}, but two gaps remain. First, a 90\% coverage guarantee averages over all questions and says nothing about the error among the single answers that a user acts on, while methods that certify those answers~\cite{geifman2017,wang2026probeguard,xu2025scrc} give no guarantee for the rest. Second, consulting agents adaptively can break the guarantee: the authors of~\cite{wang2026csc} state that their coverage result does not extend to stopping at the first singleton.
+
+We close these gaps with ConformalMed (Fig.~\ref{fig:arch}), and use it to compare consensus, a panel, and a single agent on equal terms. We ask three questions.
+\begin{description}
+\item[Q1] Is consensus among agents a sign of correctness, and does disagreement signal errors?
+\item[Q2] Does a multi-agent panel give better answers or smaller prediction sets than its best single agent?
+\item[Q3] Can every output of such a system carry a valid finite-sample certificate, even when agents are consulted adaptively?
+\end{description}
+Our contributions are as follows.
+\begin{enumerate}
+\item A three-way decision layer that returns a single answer with certified selective risk, a prediction set with coverage guaranteed \emph{within the set branch}, or an abstention. The guarantees hold under adaptive agent allocation (Theorems~\ref{th:marg}--\ref{th:branch}).
+\item A necessary and sufficient condition for disagreement to reduce the expected set size (Proposition~\ref{pr:dis}). It yields a statistical test that can be run before a system relies on disagreement.
+\item A reproducible evaluation on 2,773 test questions with three open-weight model families. Even unanimous answers of 12 agents are wrong in <<pc(min(CN(d,ALL12,'error') for d in (mq,mm,pq)),0)>> to <<pc(max(CN(d,ALL12,'error') for d in (mq,mm,pq)),0)>>\% of the cases, far more often than equally many answers chosen by one agent's calibrated confidence. The panel is not measurably better than its best member, because the other families are right on its errors about as often as a uniform guess. The certificates hold whenever their assumptions do.
+\end{enumerate}
+In the title we use \emph{conformal risk control} for the combination of two tools. The set certificate is conformal risk control~\cite{angelopoulos2024crc} with the miscoverage loss, which is the same as split conformal prediction. The answer certificate controls the risk among answered questions with high probability by Learn-then-Test~\cite{angelopoulos2025ltt}.
+
+The models are small, and the study evaluates algorithms on benchmark questions. It is not a clinical validation.

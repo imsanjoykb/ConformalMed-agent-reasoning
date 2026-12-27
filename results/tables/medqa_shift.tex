@@ -1,0 +1,17 @@
+\begin{table}[!t]
+\caption{MedQA: Calibration on Training-Set vs. Test-Set Questions (90\% Target)}\label{tab:medqa_shift}
+\centering\footnotesize\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{lccccc}
+\toprule
+& \multicolumn{3}{c}{Training set $\to$ test} & \multicolumn{2}{c}{Within test set} \\ \cmidrule(lr){2-4}\cmidrule(lr){5-6} Method & Cov. & Size & $p$ & Cov. & Size \\
+\midrule
+Single-agent LAC & 84.3 & 2.21 & 0.0012 & 89.9 & 2.55 \\
+Ensemble LAC, 4 agents & 85.8 & 2.32 & 0.014 & 90.0 & 2.62 \\
+Ensemble LAC, 12 agents & 86.1 & 2.43 & 0.020 & 90.0 & 2.71 \\
+Ensemble APS, 12 agents & 87.0 & 2.79 & 0.071 & 89.9 & 3.07 \\
+ConformalMed & 86.6 & 2.34 & 0.038 & 89.9 & 2.55 \\
+ConformalMed (all 13 agents) & 86.3 & 2.32 & 0.028 & 90.0 & 2.60 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{0.98\linewidth}\scriptsize $p$: two-sided permutation test of exchangeability (5,000 random re-partitions of the same questions). Within test set: 500 test questions calibrate, 773 evaluate, 200 random splits.\end{minipage}
+\end{table}

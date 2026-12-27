@@ -1,0 +1,48 @@
+frozen at 2026-12-25 23:15:53 | evaluation started 2026-12-26 21:39:09
+wrote main_reasoning.csv (45 rows)
+  main_reasoning: 0.5s
+wrote generative_subset.csv (24 rows)
+  generative: 0.0s
+wrote conformal_fixed.csv (144 rows)
+wrote conformal_resplit_summary.csv (132 rows)
+  conformal: 1.7s
+wrote medqa_within_test.csv (44 rows)
+wrote medqa_within_test_policy.csv (4 rows)
+  within_test: 0.7s
+wrote selective_risk.csv (144 rows)
+wrote risk_coverage_curves.csv (8319 rows)
+wrote branch_policy.csv (48 rows)
+wrote population_validation.csv (12 rows)
+  selective: 20.7s
+wrote agent_pairs.csv (507 rows)
+wrote disagreement_deciles.csv (30 rows)
+wrote disagreement_tests.csv (15 rows)
+  disagreement: 0.1s
+wrote ablation.csv (36 rows)
+  ablation: 6.6s
+wrote stage_reached.csv (2773 rows)
+wrote scalability.csv (24 rows)
+  scalability: 0.3s
+wrote cross_model.csv (12 rows)
+  cross_model: 0.3s
+wrote cross_dataset.csv (32 rows)
+  cross_dataset: 0.1s
+wrote robustness.csv (5 rows)
+wrote corrupted_agents.csv (63 rows)
+  robustness: 0.7s
+wrote reliability.csv (57 rows)
+wrote per_class_coverage.csv (11 rows)
+  diagnostics: 0.0s
+wrote statistical_tests.csv (48 rows)
+  statistics: 0.6s
+wrote exchangeability_test.csv (33 rows)
+wrote split_accuracy_gap.csv (9 rows)
+wrote disagreement_auroc.csv (18 rows)
+wrote debate_flips.csv (3 rows)
+wrote kappa_sweep.csv (21 rows)
+  exploratory: 3.5s
+wrote collaboration_headroom.csv (3 rows)
+wrote collaboration.csv (24 rows)
+  collaboration: 0.7s
+wrote consensus.csv (12 rows)
+  consensus: 1.5s

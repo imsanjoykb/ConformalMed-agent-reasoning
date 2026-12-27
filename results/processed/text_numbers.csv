@@ -1,0 +1,137 @@
+file,expression,value
+abstract.tex.in,"three(lambda d: pc(CN(d,ALL12,'error')))","37.1, 26.0, and 19.9"
+abstract.tex.in,"three(lambda d: pc(CN(d,ALL12,'error_confidence_same_count')))","6.5, 10.6, and 13.9"
+abstract.tex.in,pc(T('population_validation').ltt_violation.max()),7.3
+discussion.tex.in,"pc(max(CN(d,ALL12,'error') for d in (mq,mm,pq)),0)",37
+discussion.tex.in,"pc(min(CN(d,ALL12,'error') for d in (mq,mm,pq)),0)",20
+discussion.tex.in,"pc(max(CN(d,ALL12,'error') for d in (mq,mm,pq)),0)",37
+impact.tex.in,"pc(min(CN(d,ALL12,'error') for d in (mq,mm,pq)),0)",20
+impact.tex.in,"pc(max(CN(d,ALL12,'error') for d in (mq,mm,pq)),0)",37
+introduction.tex.in,"pc(min(CN(d,ALL12,'error') for d in (mq,mm,pq)),0)",20
+introduction.tex.in,"pc(max(CN(d,ALL12,'error') for d in (mq,mm,pq)),0)",37
+method.tex.in,f2(fz['score']['lam']),0.50
+method.tex.in,fz['score']['beta'],0
+method.tex.in,'%.3f' % SC(fz['score']),0.563
+method.tex.in,'%.3f' % SC({'kind':'pool-lac'}),0.568
+method.tex.in,int(fz['start_factor']),4
+results.tex.in,f2(fz['kappa']),0.40
+results.tex.in,f2(fz['kappa']),0.40
+results.tex.in,"pc(A(mq,'Single (gemma)'))",29.6
+results.tex.in,"three(lambda d: pc(CN(d,'Majority of 12 agents (7 or more)','error')))","46.4, 47.9, and 32.4"
+results.tex.in,"three(lambda d: pc(CN(d,ALL12,'error')))","37.1, 26.0, and 19.9"
+results.tex.in,"three(lambda d: pc(CN(d,ALL12,'error_confidence_same_count')))","6.5, 10.6, and 13.9"
+results.tex.in,"three(lambda d: pc(CN(d,ALL12,'diff')))","30.6, 15.4, and 6.0"
+results.tex.in,"three(lambda d: pc(CN(d,ALL12,'diff_lo')))","21.8, 6.6, and 2.8"
+results.tex.in,"f2(corr(mq,True))",0.79
+results.tex.in,"f2(corr(mm,True))",0.82
+results.tex.in,"f2(corr(pq,True))",0.94
+results.tex.in,"f2(corr(mq,False))",0.19
+results.tex.in,"f2(corr(mm,False))",0.20
+results.tex.in,"f2(corr(pq,False))",0.51
+results.tex.in,"f2(V('disagreement_auroc','auroc',dataset=mq,signal='Weighted JSD, all agents'))",0.35
+results.tex.in,"f2(V('disagreement_auroc','auroc',dataset=mm,signal='Weighted JSD, all agents'))",0.36
+results.tex.in,"f2(V('disagreement_auroc','auroc',dataset=pq,signal='Weighted JSD, all agents'))",0.40
+results.tex.in,"f2(T('disagreement_auroc').query(""signal=='Vote disagreement, 12 agents'"").auroc.min())",0.54
+results.tex.in,"f2(T('disagreement_auroc').query(""signal=='Vote disagreement, 12 agents'"").auroc.max())",0.59
+results.tex.in,"f2(T('disagreement_auroc').query(""signal=='One minus top posterior'"").auroc.min())",0.71
+results.tex.in,"f2(T('disagreement_auroc').query(""signal=='One minus top posterior'"").auroc.max())",0.75
+results.tex.in,"pv(V('disagreement_tests','p',dataset=mq,feature='D'))",=0.392
+results.tex.in,"pv(V('disagreement_tests','p',dataset=mm,feature='D'))",=0.305
+results.tex.in,"pv(V('disagreement_tests','p',dataset=pq,feature='D'))",=0.236
+results.tex.in,"f2(T('disagreement_tests').query(""feature=='V'"").p.min())",0.10
+results.tex.in,"pc(A(mq,OURS))",56.3
+results.tex.in,"pc(A(mm,OURS))",55.7
+results.tex.in,"pc(A(pq,OURS))",73.6
+results.tex.in,"pc(ST(mq,'Majority vote (heterog.)','diff','accuracy'))",7.0
+results.tex.in,"pc(ST(mm,'Majority vote (heterog.)','diff','accuracy'))",8.0
+results.tex.in,"pc(ST(pq,'Majority vote (heterog.)','diff','accuracy'))",6.2
+results.tex.in,"pc(ST(mm,'Prob. average (heterog.)','diff','accuracy'))",5.9
+results.tex.in,"'%+.1f' % (100*ST(mq,'Single (llama)','diff','accuracy'))",+0.1
+results.tex.in,"'%+.1f' % (100*ST(mm,'Single (llama)','diff','accuracy'))",-0.6
+results.tex.in,"'%+.1f' % (100*ST(pq,'Single (llama)','diff','accuracy'))",+0.0
+results.tex.in,"three(lambda d: str(int(CB(d,'Majority vote (heterog.)','fixed'))))","80, 72, and 20"
+results.tex.in,"three(lambda d: str(int(CB(d,'Majority vote (heterog.)','broken'))))","168, 158, and 51"
+results.tex.in,"pc(max(CB(d,FULL,'hi') for d in (mq,mm,pq)))",0.7
+results.tex.in,pc(T('collaboration').hi.max()),1.8
+results.tex.in,"three(lambda d: pc(HR(d,'qwen_right_if_best_wrong')))","25.0, 25.6, and 18.9"
+results.tex.in,"three(lambda d: pc(HR(d,'gemma_right_if_best_wrong')))","25.0, 29.1, and 27.3"
+results.tex.in,"three(lambda d: pc(HR(d,'others_right_when_agree_against')))","21.9, 23.8, and 24.4"
+results.tex.in,"three(lambda d: pc(HR(d,'best_right_when_agree_against')))","50.5, 49.2, and 68.3"
+results.tex.in,"three(lambda d: pc(HR(d,'ideal_router_accuracy')))","74.5, 75.9, and 81.8"
+results.tex.in,"three(lambda d: pc(HR(d,'router_accuracy_two_guessers')))","75.4, 75.4, and 88.3"
+results.tex.in,"pc(V('debate_flips','changed',dataset=mq))",25.8
+results.tex.in,"pc(V('debate_flips','changed',dataset=pq))",85.5
+results.tex.in,"pc(V('debate_flips','changed_if_unanimous',dataset=pq))",84.8
+results.tex.in,"f3(A(pq,'Single, uncalibrated (llama)','ece'))",0.184
+results.tex.in,"f3(A(pq,'Single (llama)','ece'))",0.034
+results.tex.in,"f3(A(mq,OURS,'ece'))",0.139
+results.tex.in,"f2(R(mq,OURS))",2.49
+results.tex.in,"f2(R(mm,OURS))",2.52
+results.tex.in,"f2(R(pq,OURS))",1.73
+results.tex.in,"f2(R(mq,ENS))",2.63
+results.tex.in,"f2(R(mm,ENS))",2.72
+results.tex.in,"f2(R(pq,ENS))",2.03
+results.tex.in,"f2(-ST(mq,ENS,'diff'))",0.08
+results.tex.in,"f2(-ST(mm,ENS,'diff'))",0.27
+results.tex.in,"f2(-ST(pq,ENS,'diff'))",0.37
+results.tex.in,"f2(R(mq,'Single-agent LAC'))",2.49
+results.tex.in,"f2(R(mm,'Single-agent LAC'))",2.52
+results.tex.in,"f2(R(pq,'Single-agent LAC'))",1.73
+results.tex.in,"pc(FX(mq,'Single-agent LAC'))",84.3
+results.tex.in,"pc(R(mq,OURS,'singleton_error'))",16.2
+results.tex.in,"pc(R(mm,OURS,'singleton_error'))",15.2
+results.tex.in,"pc(R(pq,OURS,'singleton_error'))",11.2
+results.tex.in,"pc(V('per_class_coverage','coverage',dataset=pq,label='A'))",98.6
+results.tex.in,"pc(V('per_class_coverage','coverage',dataset=pq,label='B'))",94.1
+results.tex.in,"pc(V('per_class_coverage','coverage',dataset=pq,label='C'))",14.5
+results.tex.in,"pc(BP(mm,.3,'answer_rate'))",35.4
+results.tex.in,"pc(BP(mm,.3,'answered_error'))",21.5
+results.tex.in,"pc(BP(mm,.3,'set_rate'))",41.8
+results.tex.in,"pc(BP(mm,.3,'set_coverage'))",90.0
+results.tex.in,"pc(BP(mm,.3,'abstain_rate'))",22.8
+results.tex.in,"pc(BP(pq,.2,'answer_rate'))",68.8
+results.tex.in,"pc(BP(pq,.2,'answered_error'))",14.5
+results.tex.in,pc(T('population_validation').ltt_violation.max()),7.3
+results.tex.in,pc(T('population_validation').query('plugin_violation>0').plugin_violation.min()),50.0
+results.tex.in,pc(T('population_validation').plugin_violation.max()),62.5
+results.tex.in,pc(np.floor(1000*T('population_validation').mean_set_coverage.min())/1000),90.1
+results.tex.in,"pc(PO(mq,.2,'ltt_certified'))",63.1
+results.tex.in,"pc(PO(mq,.2,'sgr_certified'))",33.1
+results.tex.in,"pc(BP(mq,.2,'answered_error'))",26.2
+results.tex.in,"pc(BP(mq,.3,'answered_error'))",32.7
+results.tex.in,"pv(V('exchangeability_test','p',dataset=mq,method=OURS))",=0.038
+results.tex.in,"pv(V('exchangeability_test','p',dataset=mq,method='Single-agent LAC'))",=0.001
+results.tex.in,"pc(V('medqa_within_test','coverage',method=OURS,alpha=.1))",89.9
+results.tex.in,"pc(V('medqa_within_test_policy','answered_error',target=.2))",15.4
+results.tex.in,"pc(V('medqa_within_test_policy','answered_error',target=.3))",22.4
+results.tex.in,"pc(V('split_accuracy_gap','acc_devcal',dataset=mq,model='llama'))",63.6
+results.tex.in,"pc(V('split_accuracy_gap','acc_test',dataset=mq,model='llama'))",57.5
+results.tex.in,"'%+.2f' % V('ablation','delta_size',dataset=mq,variant='w/o generalist agent')",+0.08
+results.tex.in,"'%+.2f' % V('ablation','delta_size',dataset=mm,variant='w/o generalist agent')",+0.15
+results.tex.in,"'%+.2f' % V('ablation','delta_size',dataset=mm,variant='w/o reliability weights')",+0.11
+results.tex.in,"pc(V('ablation','coverage',dataset=mq,variant='w/o conformal calibration'))",87.0
+results.tex.in,"pc(V('ablation','coverage',dataset=mm,variant='w/o conformal calibration'))",97.6
+results.tex.in,"f2(V('cross_model','average_size',dataset=mm,panel='heterogeneous'))",2.72
+results.tex.in,"f2(V('cross_model','ours_size',dataset=mm,panel='heterogeneous'))",2.51
+results.tex.in,"f2(V('cross_model','average_size',dataset=pq,panel='heterogeneous'))",2.03
+results.tex.in,"f2(V('cross_model','ours_size',dataset=pq,panel='heterogeneous'))",1.73
+results.tex.in,"pc(V('scalability','stage1_share',dataset=mq,config='Adaptive'))",90.7
+results.tex.in,"pc(V('scalability','stage1_share',dataset=mm,config='Adaptive'))",62.3
+results.tex.in,"pc(V('scalability','stage1_share',dataset=pq,config='Adaptive'))",99.0
+results.tex.in,"f2(A(mq,OURS,'calls'))",1.60
+results.tex.in,"f2(A(mm,OURS,'calls'))",5.00
+results.tex.in,"f2(A(pq,OURS,'calls'))",1.03
+results.tex.in,"pc(1-A(mq,OURS,'compute')/A(mq,FULL,'compute'),0)",62
+results.tex.in,"pc(1-A(mm,OURS,'compute')/A(mm,FULL,'compute'),0)",51
+results.tex.in,"pc(1-A(pq,OURS,'compute')/A(pq,FULL,'compute'),0)",61
+results.tex.in,"f2(max(abs(R(d,OURS)-R(d,FULL)) for d in (mq,mm,pq)))",0.04
+results.tex.in,ROB(),"Table~\ref{tab:robustness} summarizes the synthetic perturbations. Replacing half of a PubMedQA abstract lowered accuracy from 73.0\% to 66.0\% (exact McNemar $p=0.007$, uncorrected). Prediction sets grew from 1.59 to 1.81 labels, and coverage did not fall. Removing findings or adding irrelevant sentences had smaller effects on MedQA that we cannot distinguish from chance ($p=0.08$ and $p=0.48$). The critic was hardly swayed by a false consensus: told that every panel agent backed one wrong option with 90\% confidence, it chose that option in 20.5\% of the MedQA cases, against 16.2\% with the true opinions. This also suggests that it makes little use of the panel."
+results.tex.in,pc(CD()),3.9
+results.tex.in,"pc(V('corrupted_agents','coverage',dataset=mm,corrupted=4,method=FULL))",54.3
+results.tex.in,"pc(V('corrupted_agents','coverage',dataset=mm,corrupted=4,method=ENS))",88.9
+results.tex.in,"pc(V('cross_dataset','coverage',source=mq,target=mm,method=OURS,alpha=.1))",91.5
+results.tex.in,"pc(V('cross_dataset','coverage',source=mm,target=mq,method=OURS,alpha=.1))",86.6
+results.tex.in,GEN(),"On 60 random questions per dataset (Table~\ref{tab:generative}), chain-of-thought prompting of Qwen3-1.7B reached 48.3\%, 55.0\%, and 73.3\%, self-consistency 45.0\%, 58.3\%, and 75.0\%, and the reduced MedAgents protocol 50.0\%, 51.7\%, and 68.3\%. The single Llama agent, which writes no text, reached 63.3\%, 61.7\%, and 80.0\%. With intervals of about $\pm12$ points, the subset supports no ranking of these methods. It does show their cost: the generative pipelines needed 2 to 33~s of batched computation per question."
+supp_body.tex.in,'%.3f' % DEV('development_history/v1_development.json'),0.892
+supp_body.tex.in,'%.3f' % DEV1(),0.857
+supp_body.tex.in,'%.3f' % DEV('development.json'),0.860

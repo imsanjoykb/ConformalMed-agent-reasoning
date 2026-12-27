@@ -1,0 +1,64 @@
+{"event": "start", "time": "2026-12-25 18:39:31", "model": "llama", "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 5373, "batches": 631, "suffix_tokens": 129}
+18:39:52 batch 1/631 q=14 tok/s=192 elapsed=0.3m eta=217.9m
+{"event": "start", "time": "2026-12-25 18:44:46", "model": "llama", "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 5258, "batches": 199, "suffix_tokens": 129}
+18:46:07 batch 1/199 q=23 tok/s=188 elapsed=1.3m eta=265.9m
+{"event": "start", "time": "2026-12-25 18:54:46", "model": "llama", "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 5133, "batches": 444, "suffix_tokens": 129}
+18:55:05 batch 1/444 q=6 tok/s=261 elapsed=0.3m eta=144.6m
+19:00:47 batch 11/444 q=125 tok/s=200 elapsed=6.0m eta=237.3m
+19:06:05 batch 21/444 q=247 tok/s=212 elapsed=11.3m eta=227.9m
+19:10:58 batch 31/444 q=357 tok/s=214 elapsed=16.2m eta=215.8m
+19:15:57 batch 41/444 q=455 tok/s=215 elapsed=21.2m eta=208.3m
+19:21:32 batch 51/444 q=594 tok/s=216 elapsed=26.8m eta=206.3m
+19:26:23 batch 61/444 q=702 tok/s=219 elapsed=31.6m eta=198.5m
+19:31:17 batch 71/444 q=823 tok/s=222 elapsed=36.5m eta=191.9m
+{"event": "start", "time": "2026-12-25 19:34:32", "model": "llama", "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 4258, "batches": 369, "suffix_tokens": 129}
+19:35:03 batch 1/369 q=11 tok/s=224 elapsed=0.5m eta=188.5m
+19:39:52 batch 11/369 q=112 tok/s=208 elapsed=5.3m eta=173.6m
+19:44:04 batch 21/369 q=247 tok/s=217 elapsed=9.5m eta=157.9m
+19:49:10 batch 31/369 q=364 tok/s=213 elapsed=14.6m eta=159.5m
+19:55:33 batch 41/369 q=464 tok/s=197 elapsed=21.0m eta=168.2m
+20:00:38 batch 51/369 q=590 tok/s=199 elapsed=26.1m eta=162.8m
+20:05:55 batch 61/369 q=723 tok/s=194 elapsed=31.4m eta=158.4m
+20:10:01 batch 71/369 q=819 tok/s=197 elapsed=35.5m eta=148.9m
+20:14:38 batch 81/369 q=924 tok/s=198 elapsed=40.1m eta=142.6m
+20:20:53 batch 91/369 q=1056 tok/s=193 elapsed=46.4m eta=141.6m
+20:25:11 batch 101/369 q=1162 tok/s=194 elapsed=50.6m eta=134.4m
+20:29:17 batch 111/369 q=1254 tok/s=196 elapsed=54.7m eta=127.2m
+20:35:35 batch 121/369 q=1370 tok/s=191 elapsed=61.0m eta=125.1m
+20:40:34 batch 131/369 q=1507 tok/s=192 elapsed=66.0m eta=120.0m
+20:44:40 batch 141/369 q=1621 tok/s=194 elapsed=70.1m eta=113.4m
+20:49:58 batch 151/369 q=1745 tok/s=194 elapsed=75.4m eta=108.9m
+20:54:22 batch 161/369 q=1864 tok/s=195 elapsed=79.8m eta=103.1m
+{"event": "start", "time": "2026-12-25 20:57:12", "model": "llama", "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 2348, "batches": 203, "suffix_tokens": 129}
+20:57:50 batch 1/203 q=19 tok/s=238 elapsed=0.6m eta=127.3m
+21:01:56 batch 11/203 q=114 tok/s=221 elapsed=4.7m eta=82.5m
+21:05:57 batch 21/203 q=208 tok/s=231 elapsed=8.7m eta=75.7m
+21:09:50 batch 31/203 q=320 tok/s=239 elapsed=12.6m eta=70.1m
+21:13:37 batch 41/203 q=435 tok/s=246 elapsed=16.4m eta=64.8m
+21:16:56 batch 51/203 q=546 tok/s=248 elapsed=19.7m eta=58.8m
+21:20:57 batch 61/203 q=656 tok/s=248 elapsed=23.7m eta=55.3m
+21:26:06 batch 71/203 q=770 tok/s=237 elapsed=28.9m eta=53.7m
+{"event": "start", "time": "2026-12-25 21:33:41", "model": "llama", "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 1505, "batches": 126, "suffix_tokens": 129}
+21:34:36 batch 1/126 q=7 tok/s=99 elapsed=0.9m eta=116.0m
+21:44:22 batch 11/126 q=132 tok/s=88 elapsed=10.7m eta=111.8m
+21:54:34 batch 21/126 q=248 tok/s=89 elapsed=20.9m eta=104.5m
+22:01:45 batch 31/126 q=359 tok/s=100 elapsed=28.1m eta=86.0m
+{"event": "start", "time": "2026-12-25 22:03:17", "model": "llama", "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 1146, "batches": 95, "suffix_tokens": 129}
+22:03:46 batch 1/95 q=8 tok/s=150 elapsed=0.5m eta=45.1m
+22:09:41 batch 11/95 q=139 tok/s=161 elapsed=6.4m eta=48.8m
+22:18:11 batch 21/95 q=259 tok/s=129 elapsed=14.9m eta=52.5m
+22:29:27 batch 31/95 q=379 tok/s=112 elapsed=26.2m eta=54.0m
+22:36:59 batch 41/95 q=496 tok/s=115 elapsed=33.7m eta=44.4m
+22:43:32 batch 51/95 q=624 tok/s=119 elapsed=40.2m eta=34.7m
+22:49:42 batch 61/95 q=752 tok/s=123 elapsed=46.4m eta=25.9m
+22:58:06 batch 71/95 q=865 tok/s=123 elapsed=54.8m eta=18.5m
+23:03:16 batch 81/95 q=972 tok/s=129 elapsed=60.0m eta=10.4m
+23:08:21 batch 91/95 q=1104 tok/s=136 elapsed=65.1m eta=2.9m
+23:09:48 batch 95/95 q=1146 tok/s=139 elapsed=66.5m eta=0.0m
+{"event": "end", "time": "2026-12-25 23:09:48", "questions": 1146, "tokens": 554438, "seconds": 3990.9, "peak_rss_gb": 13.87}
+{"event": "start", "time": "2026-12-25 23:10:37", "model": "llama", "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 0, "batches": 0, "suffix_tokens": 129}
+{"event": "end", "time": "2026-12-25 23:10:37", "questions": 0, "tokens": 0, "seconds": 0.0, "peak_rss_gb": 10.14}
+{"event": "start", "time": "2026-12-25 23:11:27", "model": "llama", "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 0, "batches": 0, "suffix_tokens": 129}
+{"event": "end", "time": "2026-12-25 23:11:27", "questions": 0, "tokens": 0, "seconds": 0.0, "peak_rss_gb": 10.14}
+{"event": "start", "time": "2026-12-25 23:12:14", "model": "llama", "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff", "prompts": "cd67e11d87d6", "torch": "2.16.0+cu132", "py": "3.13.18", "todo": 0, "batches": 0, "suffix_tokens": 129}
+{"event": "end", "time": "2026-12-25 23:12:14", "questions": 0, "tokens": 0, "seconds": 0.0, "peak_rss_gb": 10.14}

@@ -1,0 +1,68 @@
+\section{Theoretical Analysis}\label{sec:theory}
+Let $\mathcal D_0$ be the development data and let $\Pi$ collect everything fitted or chosen on it: prompts, critic protocol, vector-scaling maps, pool weights, posterior coefficients, cascade order and threshold $\kappa$, score, abstention rule, and testing grid. All statements are conditional on $\mathcal D_0$, so $\Pi$ is fixed.
+
+\begin{assumption}[Exchangeability]\label{as:exch}
+Given $\mathcal D_0$, the calibration pairs and the test pair $(X_{n+1},Y_{n+1})$ are exchangeable.
+\end{assumption}
+\begin{assumption}[I.i.d. sampling]\label{as:iid}
+Given $\mathcal D_0$, the calibration pairs and the test pair are i.i.d.
+\end{assumption}
+
+\subsection{Marginal Coverage Under Adaptive Allocation}
+\begin{theorem}\label{th:marg}
+Let $S(x,y)$ be the score computed at the stage $T(x)$ where the cascade stops, let $S_i=S(X_i,Y_i)$, $k=\lceil (n+1)(1-\alpha)\rceil$, and let $\hat q=S_{(k)}$ if $k\le n$ and $\hat q=+\infty$ otherwise. Under Assumption~\ref{as:exch}, $C(x)=\{y:S(x,y)\le\hat q\}$ satisfies $\Pr\{Y_{n+1}\in C(X_{n+1})\}\ge 1-\alpha$.
+\end{theorem}
+\begin{IEEEproof}
+Because $\Pi$ is fixed, the number of agents consulted, their messages, the pooled posterior and hence $S$ are deterministic functions of $(x,y)$. Therefore $S_1,\dots,S_{n+1}$ are exchangeable. If $k>n$, then $C$ is the full label set and the claim is trivial. Otherwise $S_{n+1}\le S_{(k)}$ holds whenever the rank of $S_{n+1}$ among the $n+1$ scores (ties broken uniformly at random) is at most $k$, which has probability $k/(n+1)\ge 1-\alpha$.
+\end{IEEEproof}
+The theorem covers adaptive allocation because one score is calibrated \emph{after} the stopping rule. It would fail if each stage were calibrated separately and the first singleton were returned, since the stopping event would then depend on the calibration labels.
+
+\subsection{Certificate for Single Answers}
+Let $\hat y(x)$ be the top answer, $g(x)$ its posterior, $E=\mathbf 1\{\hat y(X)\ne Y\}$, and $R(t)=\Pr\{E=1\mid g(X)\ge t\}$ the \emph{selective risk}. Half $A$ of the calibration data, of size $n_A$, tests $H_j:R(t_j)>r$ along the frozen grid $t_1>\dots>t_m$ with
+\begin{equation}
+p_j=\Pr\{\mathrm{Bin}(N_j,r)\le k_j\},\label{eq:pval}
+\end{equation}
+where $N_j=\#\{i\in A:g(X_i)\ge t_j\}$ and $k_j$ is the number of errors among them. Testing stops at the first $p_j>\delta$, and $\hat\tau$ is the last rejected threshold; if none is rejected, no question is answered.
+\begin{theorem}\label{th:sel}
+Under Assumption~\ref{as:iid}, with probability at least $1-\delta$ over $A$, either no question is answered or $R(\hat\tau)\le r$.
+\end{theorem}
+\begin{IEEEproof}
+Given $N_j=\nu\geq 1$, the errors among the selected points are i.i.d.\ Bernoulli with mean $R(t_j)$, so $k_j\sim\mathrm{Bin}(\nu,R(t_j))$. If $R(t_j)>r$, then $k_j$ stochastically dominates $\mathrm{Bin}(\nu,r)$ and $\Pr(p_j\le\delta\mid N_j=\nu)\le\delta$; for $\nu=0$, $p_j=1$. Averaging over $N_j$ keeps the bound. Let $j^\star$ be the first index with $R(t_{j^\star})>r$; it is non-random. A false certificate requires rejecting $H_{j^\star}$, because the procedure cannot pass $j^\star$ without doing so. This has probability at most $\delta$.
+\end{IEEEproof}
+Neither monotonicity of $R$ nor a union bound over the grid is needed. At least $\lceil\log\delta/\log(1-r)\rceil$ answered questions without error are required before anything can be certified, which limits small calibration sets.
+
+\subsection{Certificate for Prediction Sets}
+For the miscoverage loss $\mathbf 1\{Y\notin C(X)\}$, conformal risk control~\cite{angelopoulos2024crc} selects the smallest threshold $q$ with $(n\hat R(q)+1)/(n+1)\le\alpha$, where $\hat R(q)$ is the calibration miscoverage. This is the $\lceil(n+1)(1-\alpha)\rceil$-th smallest score, so the set certificate below is conformal risk control applied within one branch.
+
+Let $b(x)\in\{\textsc{Answer},\textsc{Set},\textsc{Abstain}\}$ be the routing induced by $\Pi$ and $\hat\tau$. Half $B$ calibrates $\hat q_B$ as in Theorem~\ref{th:marg}, but only on its $n_S$ points with $b(X_i)=\textsc{Set}$.
+\begin{theorem}\label{th:branch}
+Under Assumption~\ref{as:iid} and $\Pr\{b(X)=\textsc{Set}\mid A\}>0$,
+\[\Pr\{Y\in C_B(X)\mid b(X)=\textsc{Set},A\}\ge1-\alpha .\]
+Moreover, on the event of Theorem~\ref{th:sel},
+\[\Pr\{\text{wrong output}\mid A\}\le r\,\pi_{\mathrm{ans}}+\alpha\,\pi_{\mathrm{set}},\]
+where a wrong output is a wrong answer or a set that misses $Y$, and $\pi_{\mathrm{ans}},\pi_{\mathrm{set}}$ are the routing probabilities given $A$.
+\end{theorem}
+\begin{IEEEproof}
+Given $A$, $b$ is a fixed function of $x$ that does not involve $B$. Conditional on which points of $B\cup\{(X,Y)\}$ are routed to \textsc{Set}, those points are i.i.d.\ from the law of $(X,Y)$ given $b(X)=\textsc{Set}$. Theorem~\ref{th:marg} applies to them for every value of $n_S$ (including $n_S=0$, where $\hat q_B=\infty$); average over $n_S$. The second claim is the law of total probability over the branches.
+\end{IEEEproof}
+Two design choices matter. Reusing $A$ for $\hat q$ would make the routing depend on the labels that calibrate the sets. Abstaining when the \emph{calibrated} set is uninformative would discard exactly the sets that cover with certainty and could push the coverage of the remaining sets below $1-\alpha$; \textsc{Abstain} is therefore decided by a development threshold.
+
+\subsection{When Does Disagreement Shrink Prediction Sets?}
+\begin{proposition}\label{pr:dis}
+Let $\mathcal G_1\subseteq\mathcal G_2$ be the information generated by $\bar p(\cdot|X)$ and by $(\bar p,D)(X,\cdot)$, let $\eta_i(x,y)=\Pr(Y=y\mid\mathcal G_i)$, and let $V_i$ be the smallest $\mathbb E|C|$ over (possibly randomized) $\mathcal G_i$-measurable sets with coverage at least $1-\alpha$. Then (a) $V_2\le V_1$. (b) $V_2=V_1$ if and only if an optimal $\mathcal G_1$-set is a threshold set of $\eta_2$, that is, $\{\eta_2>s\}\subseteq C\subseteq\{\eta_2\ge s\}$ almost everywhere for some $s$. (c) In particular, if $Y$ is conditionally independent of $D$ given $\bar p$, no use of $D$ can reduce the expected set size.
+\end{proposition}
+\begin{IEEEproof}
+(a) Every $\mathcal G_1$-measurable set is $\mathcal G_2$-measurable. (b) Let $\mu$ be the product of the law of $X$ and the counting measure on labels. Then $\mathbb E|C|=\mu(C)$ and $\Pr(Y\in C)=\int_C\eta_2\,d\mu$ for every $\mathcal G_2$-measurable $C$. Minimizing $\mu(C)$ subject to $\int_C\eta_2\,d\mu\ge1-\alpha$ is a Neyman--Pearson problem, whose solutions are exactly the threshold sets of $\eta_2$ that attain the constraint. (c) Then $\eta_2=\eta_1$ and (b) applies.
+\end{IEEEproof}
+This extends the optimality of thresholding $\Pr(Y=y|X)$~\cite{sadinle2019} to restricted information. It gives a testable criterion: disagreement can help only if it predicts $Y$ \emph{beyond} $\bar p$, which we test with a nested conditional-logit model. It also shows that a penalty $h(x)$ shared by all candidates is not harmless. Suppose half of the questions have $\eta=(0.9,0.1)$, half have $\eta=(0.6,0.4)$, and $\alpha=0.25$. Thresholding $\eta$ returns the top label everywhere, with coverage $0.75$ and size $1$. Penalizing the second type heavily leaves every within-question ranking unchanged, yet forces the full set on the first type and raises the mean size to $1.5$.
+
+\subsection{Cost of Adaptive Allocation}
+\begin{proposition}\label{pr:cost}
+If stage $s$ adds cost $c_s$ and the cascade of $M$ stages stops at $T$, then $\mathbb E[\mathrm{cost}]=\sum_{s=1}^{M}c_s\Pr(T\ge s)$ and $|\mathrm{Acc}_T-\mathrm{Acc}_M|\le\Pr\{T<M,\ \hat y_T\ne\hat y_M\}$.
+\end{proposition}
+\begin{IEEEproof}
+The first identity is linearity of expectation. For the second, correctness can differ only when the cascade stops early with a different answer.
+\end{IEEEproof}
+
+\subsection{Distribution Shift}
+If calibration data follow $P$ and the test pair follows $Q$, then $\Pr_Q\{Y\in C(X)\}\ge1-\alpha-d_{\mathrm{TV}}(P,Q)$, since the event has probability at least $1-\alpha$ when the test pair follows $P$ (cf.~\cite{barber2023}). This bound can be vacuous. Covariate shift with known likelihood ratios admits weighted conformal prediction~\cite{tibshirani2019}, but these ratios are unknown here, so we claim no guarantee under dataset shift or adversarial corruption and treat those experiments as stress tests.
