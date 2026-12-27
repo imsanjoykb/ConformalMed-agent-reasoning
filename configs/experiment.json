@@ -1,0 +1,18 @@
+{
+  "seed": 20261225,
+  "models": {
+    "gemma":  {"file": "gemma-3-1b-it-Q4_K_M.gguf", "upstream": "google/gemma-3-1b-it (GGUF: unsloth/gemma-3-1b-it-GGUF)", "sha256": "8270790f3ab69fdfe860b7b64008d9a19986d8df7e407bb018184caa08798ebd", "licence": "Gemma Terms of Use", "download": "https://github.com/dmontil/wia-models/releases/download/gemma-3-1b-q4km/gemma-3-1b-it-Q4_K_M.gguf", "params_b": 1.0},
+    "qwen":   {"file": "Qwen3-1.7B-Q4_K_M.gguf", "upstream": "Qwen/Qwen3-1.7B (GGUF: ggml-org/Qwen3-1.7B-GGUF @ daeb8e2d)", "sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5", "licence": "Apache-2.0", "download": "https://github.com/P-1411/uca-releases/releases/download/ai-model-qwen3-1.7b-v1/Qwen3-1.7B-Q4_K_M.gguf", "params_b": 1.7},
+    "llama":  {"file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf", "upstream": "meta-llama/Llama-3.2-3B-Instruct (GGUF: bartowski/Llama-3.2-3B-Instruct-GGUF)", "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff", "licence": "Llama 3.2 Community License", "download": "https://github.com/ambi1999/studyapp-models/releases/download/llama3.2-3b-q4/Llama-3.2-3B-Instruct-Q4_K_M.gguf", "params_b": 3.2}
+  },
+  "critic_backbone": "llama",
+  "splits": {
+    "medqa":    {"dev": 300, "cal": 500,  "test": 1273},
+    "medmcqa":  {"dev": 300, "cal": 1000, "test": 1000},
+    "pubmedqa": {"dev": 200, "cal": 300,  "test": 500}
+  },
+  "near_duplicate_cosine": 0.9,
+  "tokens_per_batch": 4000,
+  "robustness_n": 200,
+  "generation": {"backbone": "qwen", "n_per_dataset": 60, "max_new_tokens": 160, "sc_samples": 5, "temperature": 0.7, "top_p": 0.95}
+}

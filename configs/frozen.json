@@ -1,0 +1,47 @@
+{
+ "start_factor": 4.0,
+ "frozen_at": "2026-12-25 23:15:53",
+ "code_sha256": "280fa53990f27844a0d067d218800ab786c180593dc18e678542aa335767e286",
+ "rho": 3.0,
+ "eta": 0.01,
+ "score": {
+  "kind": "additive",
+  "lam": 0.5,
+  "beta": 0
+ },
+ "order": [
+  "llama",
+  "qwen",
+  "gemma"
+ ],
+ "kappa": 0.4,
+ "nll_tolerance": 0.005,
+ "alphas": [
+  0.2,
+  0.1,
+  0.05,
+  0.01
+ ],
+ "risk_targets": [
+  0.1,
+  0.2,
+  0.3,
+  0.4
+ ],
+ "delta": 0.1,
+ "primary": {
+  "alpha": 0.1,
+  "risk": 0.3
+ },
+ "abstain_alpha": 0.1,
+ "calibration_split": "half A certifies answers, half B calibrates sets",
+ "resplits": 200,
+ "population_draws": 2000,
+ "bootstrap": 5000,
+ "analysis_plan": [
+  "primary endpoint: average prediction-set size at alpha = 0.1 against Ensemble LAC/APS/RAPS (heterogeneous), paired bootstrap, Holm correction",
+  "secondary: accuracy (exact McNemar, Holm), certified answer rate at r = 0.3, delta = 0.1",
+  "MedQA: development accuracy on the official training split is unusually high for a 3B model, which suggests memorised training questions; calibration from that split may not be exchangeable with the official test set, so a within-test calibration (500 of the 1,273 test questions, 200 random splits) is planned before any test label is evaluated",
+  "all agents, datasets and targets are reported whatever their sign"
+ ]
+}
